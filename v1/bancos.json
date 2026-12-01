@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-11-30T15:25:25+00:00",
+ "updatedAt": "2026-12-01T05:25:24+00:00",
  "source": "Banco Central de Venezuela — Tasas informativas del sistema bancario",
  "sourceUrl": "https://www.bcv.org.ve/tasas-informativas-sistema-bancario",
- "count": 14,
- "average": 989.4841,
- "averageCount": 9,
+ "count": 15,
+ "average": 998.6939,
+ "averageCount": 10,
  "averageDays": 7,
  "banks": [
   {
@@ -24,20 +24,28 @@
    "updatedAt": "2026-11-16"
   },
   {
-   "slug": "banesco",
-   "name": "Banesco",
-   "buy": 998.8844,
-   "sell": 1053.4124,
-   "rate": 1053.4124,
-   "updatedAt": "2026-11-27"
-  },
-  {
    "slug": "bfc-banco-fondo-comun",
    "name": "BFC Banco Fondo Común",
    "buy": 1045.0305,
    "sell": 1043.1746,
    "rate": 1043.1746,
    "updatedAt": "2026-11-16"
+  },
+  {
+   "slug": "bancamiga",
+   "name": "Bancamiga",
+   "buy": 997.537,
+   "sell": 1041.9964,
+   "rate": 1041.9964,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "slug": "banesco",
+   "name": "Banesco",
+   "buy": 1030.5479,
+   "sell": 1037.5806,
+   "rate": 1037.5806,
+   "updatedAt": "2026-11-30"
   },
   {
    "slug": "banco-exterior",
@@ -50,18 +58,26 @@
   {
    "slug": "otras-instituciones",
    "name": "Otras Instituciones",
-   "buy": 991.2392,
-   "sell": 1023.9313,
-   "rate": 1023.9313,
-   "updatedAt": "2026-11-27"
+   "buy": 1007.7468,
+   "sell": 1022.0751,
+   "rate": 1022.0751,
+   "updatedAt": "2026-11-30"
+  },
+  {
+   "slug": "banco-nacional-de-credito-bnc",
+   "name": "Banco Nacional de Crédito BNC",
+   "buy": 944.5038,
+   "sell": 993.1232,
+   "rate": 993.1232,
+   "updatedAt": "2026-11-30"
   },
   {
    "slug": "banco-mercantil",
    "name": "Banco Mercantil",
-   "buy": 1016.9665,
-   "sell": 980.7636,
-   "rate": 980.7636,
-   "updatedAt": "2026-11-26"
+   "buy": 958.5149,
+   "sell": 977.3762,
+   "rate": 977.3762,
+   "updatedAt": "2026-11-30"
   },
   {
    "slug": "100-banco",
@@ -88,14 +104,6 @@
    "updatedAt": "2026-11-25"
   },
   {
-   "slug": "banco-nacional-de-credito-bnc",
-   "name": "Banco Nacional de Crédito BNC",
-   "buy": 935.3631,
-   "sell": 932.4149,
-   "rate": 932.4149,
-   "updatedAt": "2026-11-27"
-  },
-  {
    "slug": "bbva-provincial",
    "name": "BBVA Provincial",
    "buy": 925.8434,
@@ -106,10 +114,10 @@
   {
    "slug": "n58-banco-digital",
    "name": "N58 Banco Digital",
-   "buy": 926.4064,
-   "sell": 926.5454,
-   "rate": 926.5454,
-   "updatedAt": "2026-11-27"
+   "buy": 926.3591,
+   "sell": 926.4982,
+   "rate": 926.4982,
+   "updatedAt": "2026-11-30"
   },
   {
    "slug": "bangente",
