@@ -1,19 +1,19 @@
 {
- "updatedAt": "2026-12-02T15:25:21+00:00",
+ "updatedAt": "2026-12-03T05:25:23+00:00",
  "source": "Banco Central de Venezuela — Tasas informativas del sistema bancario",
  "sourceUrl": "https://www.bcv.org.ve/tasas-informativas-sistema-bancario",
  "count": 15,
- "average": 1002.5125,
+ "average": 990.3899,
  "averageCount": 10,
  "averageDays": 7,
  "banks": [
   {
    "slug": "bancaribe",
    "name": "BanCaribe",
-   "buy": 1055.0899,
-   "sell": 1080.0,
-   "rate": 1080.0,
-   "updatedAt": "2026-12-01"
+   "buy": 1031.9124,
+   "sell": 1065.0,
+   "rate": 1065.0,
+   "updatedAt": "2026-12-02"
   },
   {
    "slug": "r4",
@@ -42,10 +42,10 @@
   {
    "slug": "banco-venezolano-de-credito",
    "name": "Banco Venezolano de Crédito",
-   "buy": 984.1494,
-   "sell": 1035.0,
-   "rate": 1035.0,
-   "updatedAt": "2026-12-01"
+   "buy": 948.6663,
+   "sell": 1036.0,
+   "rate": 1036.0,
+   "updatedAt": "2026-12-02"
   },
   {
    "slug": "banco-exterior",
@@ -56,20 +56,12 @@
    "updatedAt": "2026-11-27"
   },
   {
-   "slug": "banesco",
-   "name": "Banesco",
-   "buy": 1050.076,
-   "sell": 1029.2112,
-   "rate": 1029.2112,
-   "updatedAt": "2026-12-01"
-  },
-  {
    "slug": "otras-instituciones",
    "name": "Otras Instituciones",
-   "buy": 968.5622,
-   "sell": 1025.3247,
-   "rate": 1025.3247,
-   "updatedAt": "2026-12-01"
+   "buy": 989.4361,
+   "sell": 1008.8973,
+   "rate": 1008.8973,
+   "updatedAt": "2026-12-02"
   },
   {
    "slug": "banco-nacional-de-credito-bnc",
@@ -96,12 +88,28 @@
    "updatedAt": "2026-11-12"
   },
   {
+   "slug": "bbva-provincial",
+   "name": "BBVA Provincial",
+   "buy": 956.4061,
+   "sell": 933.07,
+   "rate": 933.07,
+   "updatedAt": "2026-12-02"
+  },
+  {
    "slug": "banco-mercantil",
    "name": "Banco Mercantil",
-   "buy": 930.9975,
-   "sell": 931.0085,
-   "rate": 931.0085,
-   "updatedAt": "2026-12-01"
+   "buy": 939.7325,
+   "sell": 932.2732,
+   "rate": 932.2732,
+   "updatedAt": "2026-12-02"
+  },
+  {
+   "slug": "banesco",
+   "name": "Banesco",
+   "buy": 1026.0433,
+   "sell": 932.1597,
+   "rate": 932.1597,
+   "updatedAt": "2026-12-02"
   },
   {
    "slug": "n58-banco-digital",
@@ -110,14 +118,6 @@
    "sell": 929.2279,
    "rate": 929.2279,
    "updatedAt": "2026-12-01"
-  },
-  {
-   "slug": "bbva-provincial",
-   "name": "BBVA Provincial",
-   "buy": 925.8434,
-   "sell": 928.0815,
-   "rate": 928.0815,
-   "updatedAt": "2026-11-27"
   },
   {
    "slug": "bangente",
