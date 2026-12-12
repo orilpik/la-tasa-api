@@ -1,19 +1,19 @@
 {
- "updatedAt": "2026-12-11T15:25:22+00:00",
+ "updatedAt": "2026-12-12T05:25:24+00:00",
  "source": "Banco Central de Venezuela — Tasas informativas del sistema bancario",
  "sourceUrl": "https://www.bcv.org.ve/tasas-informativas-sistema-bancario",
  "count": 16,
- "average": 1008.6179,
+ "average": 1011.6981,
  "averageCount": 10,
  "averageDays": 7,
  "banks": [
   {
    "slug": "bancaribe",
    "name": "BanCaribe",
-   "buy": 1085.2963,
-   "sell": 1092.8998,
-   "rate": 1092.8998,
-   "updatedAt": "2026-12-09"
+   "buy": 1086.5692,
+   "sell": 1097.1786,
+   "rate": 1097.1786,
+   "updatedAt": "2026-12-11"
   },
   {
    "slug": "bangente",
@@ -24,14 +24,6 @@
    "updatedAt": "2026-12-07"
   },
   {
-   "slug": "banesco",
-   "name": "Banesco",
-   "buy": 1029.6357,
-   "sell": 1062.3444,
-   "rate": 1062.3444,
-   "updatedAt": "2026-12-10"
-  },
-  {
    "slug": "r4",
    "name": "R4",
    "buy": 1019.2088,
@@ -40,12 +32,12 @@
    "updatedAt": "2026-12-03"
   },
   {
-   "slug": "otras-instituciones",
-   "name": "Otras Instituciones",
-   "buy": 1040.4462,
-   "sell": 1057.3625,
-   "rate": 1057.3625,
-   "updatedAt": "2026-12-10"
+   "slug": "banco-exterior",
+   "name": "Banco Exterior",
+   "buy": 946.8247,
+   "sell": 1051.9151,
+   "rate": 1051.9151,
+   "updatedAt": "2026-12-11"
   },
   {
    "slug": "bfc-banco-fondo-comun",
@@ -64,20 +56,28 @@
    "updatedAt": "2026-11-30"
   },
   {
-   "slug": "banco-exterior",
-   "name": "Banco Exterior",
-   "buy": 1001.0794,
-   "sell": 1032.1517,
-   "rate": 1032.1517,
-   "updatedAt": "2026-11-27"
+   "slug": "otras-instituciones",
+   "name": "Otras Instituciones",
+   "buy": 951.9542,
+   "sell": 1034.0674,
+   "rate": 1034.0674,
+   "updatedAt": "2026-12-11"
   },
   {
    "slug": "banco-nacional-de-credito-bnc",
    "name": "Banco Nacional de Crédito BNC",
-   "buy": 985.4294,
-   "sell": 1023.5362,
-   "rate": 1023.5362,
-   "updatedAt": "2026-12-10"
+   "buy": 948.9508,
+   "sell": 1026.5623,
+   "rate": 1026.5623,
+   "updatedAt": "2026-12-11"
+  },
+  {
+   "slug": "banesco",
+   "name": "Banesco",
+   "buy": 1073.045,
+   "sell": 1021.5003,
+   "rate": 1021.5003,
+   "updatedAt": "2026-12-11"
   },
   {
    "slug": "banco-venezolano-de-credito",
@@ -85,14 +85,6 @@
    "buy": 945.1787,
    "sell": 978.3118,
    "rate": 978.3118,
-   "updatedAt": "2026-12-10"
-  },
-  {
-   "slug": "banco-mercantil",
-   "name": "Banco Mercantil",
-   "buy": 978.4532,
-   "sell": 976.1545,
-   "rate": 976.1545,
    "updatedAt": "2026-12-10"
   },
   {
@@ -110,6 +102,14 @@
    "sell": 950.7277,
    "rate": 950.7277,
    "updatedAt": "2026-12-09"
+  },
+  {
+   "slug": "banco-mercantil",
+   "name": "Banco Mercantil",
+   "buy": 951.5073,
+   "sell": 948.2962,
+   "rate": 948.2962,
+   "updatedAt": "2026-12-11"
   },
   {
    "slug": "banco-sofitasa",
