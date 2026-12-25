@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-24T15:25:22+00:00",
+ "updatedAt": "2026-12-25T05:25:36+00:00",
  "source": "Banco Central de Venezuela — Tasas informativas del sistema bancario",
  "sourceUrl": "https://www.bcv.org.ve/tasas-informativas-sistema-bancario",
  "count": 15,
- "average": 1027.9026,
- "averageCount": 8,
+ "average": 1036.0704,
+ "averageCount": 7,
  "averageDays": 7,
  "banks": [
   {
