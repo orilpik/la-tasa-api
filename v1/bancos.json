@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-27T15:25:22+00:00",
+ "updatedAt": "2026-12-28T05:25:28+00:00",
  "source": "Banco Central de Venezuela — Tasas informativas del sistema bancario",
  "sourceUrl": "https://www.bcv.org.ve/tasas-informativas-sistema-bancario",
- "count": 15,
+ "count": 14,
  "average": 1036.0704,
  "averageCount": 7,
  "averageDays": 7,
@@ -110,14 +110,6 @@
    "sell": 950.7277,
    "rate": 950.7277,
    "updatedAt": "2026-12-09"
-  },
-  {
-   "slug": "banco-sofitasa",
-   "name": "Banco Sofitasa",
-   "buy": 938.7598,
-   "sell": 941.3248,
-   "rate": 941.3248,
-   "updatedAt": "2026-11-12"
   },
   {
    "slug": "banco-de-venezuela",
