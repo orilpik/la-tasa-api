@@ -1,12 +1,28 @@
 {
- "updatedAt": "2026-12-30T15:25:22+00:00",
+ "updatedAt": "2026-12-31T05:25:25+00:00",
  "source": "Banco Central de Venezuela — Tasas informativas del sistema bancario",
  "sourceUrl": "https://www.bcv.org.ve/tasas-informativas-sistema-bancario",
  "count": 15,
- "average": 999.7819,
- "averageCount": 9,
+ "average": 1036.2626,
+ "averageCount": 10,
  "averageDays": 7,
  "banks": [
+  {
+   "slug": "bbva-provincial",
+   "name": "BBVA Provincial",
+   "buy": 950.6475,
+   "sell": 1165.2617,
+   "rate": 1165.2617,
+   "updatedAt": "2026-12-30"
+  },
+  {
+   "slug": "banesco",
+   "name": "Banesco",
+   "buy": 1060.7646,
+   "sell": 1084.1268,
+   "rate": 1084.1268,
+   "updatedAt": "2026-12-30"
+  },
   {
    "slug": "banco-exterior",
    "name": "Banco Exterior",
@@ -24,20 +40,12 @@
    "updatedAt": "2026-12-07"
   },
   {
-   "slug": "r4",
-   "name": "R4",
-   "buy": 1019.2088,
-   "sell": 1061.6471,
-   "rate": 1061.6471,
-   "updatedAt": "2026-12-03"
-  },
-  {
    "slug": "bancaribe",
    "name": "BanCaribe",
-   "buy": 1030.3237,
-   "sell": 1050.6096,
-   "rate": 1050.6096,
-   "updatedAt": "2026-12-29"
+   "buy": 1042.3342,
+   "sell": 1069.4482,
+   "rate": 1069.4482,
+   "updatedAt": "2026-12-30"
   },
   {
    "slug": "bfc-banco-fondo-comun",
@@ -64,20 +72,28 @@
    "updatedAt": "2026-12-28"
   },
   {
-   "slug": "otras-instituciones",
-   "name": "Otras Instituciones",
-   "buy": 1004.4828,
-   "sell": 1030.518,
-   "rate": 1030.518,
-   "updatedAt": "2026-12-29"
+   "slug": "r4",
+   "name": "R4",
+   "buy": 1030.3027,
+   "sell": 1025.7901,
+   "rate": 1025.7901,
+   "updatedAt": "2026-12-30"
   },
   {
-   "slug": "banesco",
-   "name": "Banesco",
-   "buy": 1050.5459,
-   "sell": 997.8208,
-   "rate": 997.8208,
-   "updatedAt": "2026-12-29"
+   "slug": "otras-instituciones",
+   "name": "Otras Instituciones",
+   "buy": 1011.6795,
+   "sell": 1019.8523,
+   "rate": 1019.8523,
+   "updatedAt": "2026-12-30"
+  },
+  {
+   "slug": "banco-nacional-de-credito-bnc",
+   "name": "Banco Nacional de Crédito BNC",
+   "buy": 953.7094,
+   "sell": 979.7663,
+   "rate": 979.7663,
+   "updatedAt": "2026-12-30"
   },
   {
    "slug": "banco-venezolano-de-credito",
@@ -102,22 +118,6 @@
    "sell": 950.7277,
    "rate": 950.7277,
    "updatedAt": "2026-12-09"
-  },
-  {
-   "slug": "banco-nacional-de-credito-bnc",
-   "name": "Banco Nacional de Crédito BNC",
-   "buy": 949.3839,
-   "sell": 950.5566,
-   "rate": 950.5566,
-   "updatedAt": "2026-12-28"
-  },
-  {
-   "slug": "bbva-provincial",
-   "name": "BBVA Provincial",
-   "buy": 950.05,
-   "sell": 950.1519,
-   "rate": 950.1519,
-   "updatedAt": "2026-12-29"
   },
   {
    "slug": "banco-de-venezuela",
