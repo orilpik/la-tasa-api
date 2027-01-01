@@ -1,8 +1,8 @@
 {
- "updatedAt": "2026-12-31T15:25:23+00:00",
+ "updatedAt": "2027-01-01T05:25:23+00:00",
  "source": "Banco Central de Venezuela — Tasas informativas del sistema bancario",
  "sourceUrl": "https://www.bcv.org.ve/tasas-informativas-sistema-bancario",
- "count": 15,
+ "count": 14,
  "average": 1036.2626,
  "averageCount": 10,
  "averageDays": 7,
@@ -46,14 +46,6 @@
    "sell": 1069.4482,
    "rate": 1069.4482,
    "updatedAt": "2026-12-30"
-  },
-  {
-   "slug": "bfc-banco-fondo-comun",
-   "name": "BFC Banco Fondo Común",
-   "buy": 1045.0305,
-   "sell": 1043.1746,
-   "rate": 1043.1746,
-   "updatedAt": "2026-11-16"
   },
   {
    "slug": "bancamiga",
